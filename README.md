@@ -31,9 +31,11 @@
 ![結果](Result.gif)
 
 - 工夫した点
-  - xxx
-  - xxx
-  - xxx
+  - PGWS4_10のRange Checkを発展させ、範囲内の色を「球の内側へどれだけ深く入っているか」で変えるようにした
+  - 深度の比較に使っていたSubtractの結果（シーンの深度 − 球の前面の深度）を、描画の判定だけでなく色の決定にも流用した
+  - 深度の差をRemapで0〜1に直し、紫→青→緑→黄→赤のグラデーションで色づけることで、内側の深さが色で分かるようにした
+  - 元のRange Checkの陰影（法線とライト方向の内積）もMultiplyで掛け合わせ、色の変化と立体感が両立するようにした
+  - 深度の記録まわり（Camera Depth、Depth Sphere、Depth Renderingレイヤー、Depth Render Texture）はPGWS4_10と同じ構成を再利用した
 
 ## 進め方
 
